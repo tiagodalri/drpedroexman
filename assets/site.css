@@ -379,3 +379,50 @@ details.mais>summary{display:none}
 /* ---------- tablet ---------- */
 @media (max-width:960px){.corpo,.cab{grid-template-columns:minmax(0,1fr)}.cab{gap:10px}.cab .n{border:0;padding:0}.corpo>*:first-child{grid-column:1}.trilha>*{min-width:0}}
 @media (min-width:701px) and (max-width:860px){nav{gap:16px;font-size:13.5px}nav a:not(.bt){display:block}nav .bt{display:none}.marca>span{white-space:nowrap}}
+
+/* ---------- home enxuta e páginas internas ---------- */
+nav a[aria-current]{color:var(--teal-dark);font-weight:600}
+.vermais{display:inline-block;font-size:15px;font-weight:600;color:var(--teal-dark);text-decoration:none;border-bottom:1px solid var(--teal);padding:6px 0 5px}
+.vermais:hover{color:var(--teal)}
+.vermais::after{content:"\2192";margin-left:8px}
+.corpo .destaque{margin-bottom:32px}
+.corpo .numeros{margin-bottom:56px}
+.corpo .dests,#guias .guias,.corpo .tv{margin-bottom:40px}
+.areas{margin-bottom:-40px}
+.guias{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px;border-top:1px solid var(--ink)}
+.guias a{display:block;padding:22px 32px 22px 0;border-bottom:1px solid var(--line);text-decoration:none;position:relative}
+.guias a::after{content:"\2192";position:absolute;right:4px;top:24px;color:var(--teal)}
+.guias strong{display:block;font:400 24px/1.25 "Newsreader",Georgia,serif}
+.guias span{display:block;margin-top:6px;font-size:15px;color:var(--ink-2)}
+.guias a:hover strong{color:var(--teal)}
+.interna{padding-top:72px;padding-bottom:110px}
+.interna h1{font:400 clamp(40px,5.6vw,72px)/1.04 "Newsreader",Georgia,serif;letter-spacing:-.018em;margin:0 0 20px}
+.interna>.intro{font:400 22px/1.5 "Newsreader",Georgia,serif;color:var(--ink-2);max-width:56ch;margin:0 0 64px}
+.interna h2{font:400 34px/1.15 "Newsreader",Georgia,serif;letter-spacing:-.01em;margin:72px 0 28px}
+.interna .vgrupos h2{margin:0 0 24px;padding-top:24px;border-top:1px solid var(--ink)}
+.interna .vg{margin-bottom:64px}
+.interna ol.pubs,.interna .colab{max-width:80ch}
+.interna .colab{margin:0 0 24px}
+.interna .revistas{margin-bottom:24px;max-width:60ch}
+.interna .palco{max-width:860px;margin:0}
+.interna .dests{margin-bottom:72px}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+.duas>div{min-width:0}
+@media (max-width:760px){.guias,.duas{grid-template-columns:minmax(0,1fr)}.duas{gap:0}}
+@media (max-width:700px){
+  nav a:not(.bt){font-size:25px;padding:14px 0}
+  nav a[aria-current]{font-weight:500}
+  .areas{margin-bottom:-22px}
+  .guias a{padding:16px 32px 16px 0}
+  .guias a::after{top:17px}
+  .guias strong{font-size:20px}
+  .corpo .destaque{margin-bottom:20px}
+  .corpo .numeros,.corpo .dests,#guias .guias,.corpo .tv{margin-bottom:28px}
+  .vermais{padding:12px 0 8px}
+  .interna{padding-top:32px;padding-bottom:56px}
+  .interna>.intro{font-size:18.5px;margin-bottom:36px}
+  .interna h2{font-size:27px;margin:44px 0 18px}
+  .interna .vgrupos h2{margin-bottom:18px;padding-top:18px}
+  .interna .dests,.interna .vg{margin-bottom:40px}
+  .interna .palco{margin:0 -20px}
+}
